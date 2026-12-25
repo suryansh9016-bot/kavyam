@@ -1,211 +1,387 @@
 {
-  "commands": [
-    {
-      "id": "slavic-20261225-world",
-      "type": "add_world",
-      "title": "Astraverse",
-      "target": "Fantasy",
-      "text": "Gods, kings and old myths live again"
-    },
-    {
-      "id": "slavic-20261225-group",
-      "type": "add_group",
-      "title": "Slavic Mythos",
-      "world": "Astraverse",
-      "target": "Leader: Perun. Base: World Oak / Irij",
-      "text": "GROUP: Slavic Mythos. Leader: Perun, the Thunder King. Base: the World Oak and Irij, the Storm-Crown. Goal: survive the winter, keep every oath, and stand with Kishkindha when the god-war comes. Motto: 'Iron, winter and blood oaths — we do not break.'\n\nTHE SEVEN PILLARS: 1. Perun — Thunder King and Oath-Keeper. 2. Svarog — Celestial Blacksmith. 3. Veles — Lord of Nav, the Dark Wildcard. 4. Svetovid — Four-Headed War General. 5. Morana — Goddess of Winter and the Killing Cold. 6. Baba Yaga — Border-Witch of Dark Kishkindha. 7. Koschei the Deathless — the Immortal Lich.\n\nThey are not a happy family. Perun and Veles are eternal enemies. Morana obeys Perun but does not forgive him. Baba Yaga answers to no one. Koschei is an enemy of the crown. But all of them belong to the same frozen realm, anchored by the colossal World Oak."
-    },
-    {
-      "id": "slavic-20261225-perun",
-      "type": "add_character",
-      "title": "Perun",
-      "world": "Astraverse",
-      "target": "The Thunder King and Oath-Keeper",
-      "text": "Group: Slavic Mythos. Role: King of the Slavic gods. Age: About 45,000 years. He looks like a warlord in his late 40s. Home: Irij, the Storm-Crown, at the top of the World Oak. Power: Thunder, lightning, storms and oaths. Status: Alive.\n\nLOOK: Perun is very tall and broad, about 8 feet 2 inches. His body is heavy like stone. His hair is silver-white and swept back. His moustache and beard are thick and copper-gold. He wears matte-black plate armour made of storm-forged iron. Under it he wears dark leather. Wolf fur sits on his shoulders. Glowing amber and blue lines run on his armour. Lightning moves in these lines. His weapon is a big double-headed battle-axe of lightning. He carries it on his back.\n\nSTORY: Perun is the supreme king of the Slavic gods. He won his throne by driving Veles, the serpent god, down into the underworld. Long ago, he fought beside Nirbhik's father in the border wars. There they made a blood oath. That oath joined the Slavic gods and Kishkindha like brothers. It can never be broken.\n\nPEOPLE: Nirbhik — Perun is his strict uncle. He trains Nirbhik in stance and willpower, with tough love. Svarog — Perun respects him deeply. Svarog is his elder and his weapons-maker. Veles — his bitter enemy for all time. Still, both obey the old cosmic laws. Svetovid and Morana — his two most deadly war commanders."
-    },
-    {
-      "id": "slavic-20261225-svarog",
-      "type": "add_character",
-      "title": "Svarog",
-      "world": "Astraverse",
-      "target": "The Celestial Blacksmith",
-      "text": "Group: Slavic Mythos. Role: God of the sky-fire and the forge. Age: Primordial, more than 100,000 years. He looks like a massive elder in his 60s. Home: The Sky-Forge, inside the burning heart of the World Oak's upper trunk. Power: Sky-fire, celestial iron and god-killing weapons. Status: Alive.\n\nLOOK: Svarog is colossal, about 9 feet 4 inches. He is built like a living anvil. His forearms are thicker than tree trunks. His skin is dark with soot. His eyes glow amber, like a furnace. Molten sparks drift in his heavy braided iron-grey beard. He wears a blackened-bronze forge apron that can bear great heat, and segmented forge-armour. His brass gauntlets glow white-hot when he strikes metal.\n\nSTORY: Svarog is the oldest living Slavic god. He hammered the firmament — the sky roof — of their realm into shape. He gave celestial iron to the gods. His son Dazhbog, the Slavic sun god, died in an early battle. After that, Svarog became cold and quiet. Now he gives all his time to one work: forging weapons that can kill god-slayers.\n\nPEOPLE: Perun — his trusted king, who protects the forge. Nirbhik — Svarog respects the fire in Nirbhik's blood. He repairs and upgrades Nirbhik's Divine Fire Gada for the coming war. Koschei — Svarog hates him. Koschei stole forbidden metal-work from this forge to lock away his own soul."
-    },
-    {
-      "id": "slavic-20261225-veles",
-      "type": "add_character",
-      "title": "Veles",
-      "world": "Astraverse",
-      "target": "Lord of Nav, the Dark Wildcard",
-      "text": "Group: Slavic Mythos. Role: God of the underworld, magic, wealth and oaths. Age: About 44,000 years. He looks lean and sharp, in his mid-40s. Home: Nav, the drowned underworld around the roots of the World Oak. Power: Dark magic, water, shadow, oaths and shape-changing. Status: Alive.\n\nLOOK: In human form Veles is about 7 feet 8 inches, lean and predatory. His skin is pale and his face is sharp. He can change shape into a 25-foot dire bear, or a 100-foot black serpent. Heavy curved obsidian horns are part of his sleek dark-scale armour. Living dark moss and silver oath-chains are woven into it. His weapon is a twisted staff of iron and bone. It can bend shadows and water.\n\nSTORY: Veles is the god of the underworld, magic, wealth and oaths. Again and again he raided Perun's sky-realm. He did it from pride, and from hunger for dominion. Their fights made storms that shook the cosmos. Honour means nothing to him. Only survival and power matter.\n\nPEOPLE: Perun — his mortal enemy. But when Dasanan's temple-ships break into the World Oak, they must make a tense truce. Baba Yaga — an old underworld acquaintance. They trade secrets. They never trust each other. Dasanan — Veles is tempted to make a deal with him for power. Then he learns Dasanan wants to wipe out all gods. So Veles makes a brutal, desperate last stand."
-    },
-    {
-      "id": "slavic-20261225-svetovid",
-      "type": "add_character",
-      "title": "Svetovid",
-      "world": "Astraverse",
-      "target": "The Four-Headed War General",
-      "text": "Group: Slavic Mythos. Role: Supreme war general of the West Slavs. Age: About 30,000 years. Ageless, like a statue. Home: Arkona Citadel, a white-stone island fortress on the astral sea. Power: Sees all four directions, and a little ahead in time. Status: Alive — killed by Bhram in the god-war (his tragedy).\n\nLOOK: Svetovid is a towering monolith, about 8 feet 6 inches. He stands straight, like a perfect soldier. He has four calm faces. They look north, south, east and west. The faces sit inside a sleek split-visored helm of brushed silver and white ceramic. He wears white and gunmetal plate armour, with four scabbards on his shoulders. His weapons are a massive rune-etched greatsword and a high-tension recurve bow.\n\nSTORY: Svetovid is the greatest battlefield strategist of the West Slavs. His four faces see every angle of space. They also see slightly ahead in time. So in thirty thousand years, he has never been ambushed or outflanked.\n\nPEOPLE: Perun — Svetovid is his fiercely loyal chief general. Morana — cold, professional war-partners. They plan winter sieges together. Dasanan and Bhram — his tragedy. Dasanan's strategist Bhram breaks Svetovid's four-way sight and kills him. His death proves to the whole cosmos that no god is safe."
-    },
-    {
-      "id": "slavic-20261225-morana",
-      "type": "add_character",
-      "title": "Morana",
-      "world": "Astraverse",
-      "target": "Goddess of Winter and the Killing Cold",
-      "text": "Group: Slavic Mythos. Role: Goddess of winter and deathly cold. Age: About 22,000 years. She looks sharp and royal, in her early 30s. Home: The White Wastes, frozen tundra at the outer rim of the Slavic realm. Power: Killing cold, ice and winter storms. Status: Alive.\n\nLOOK: Morana is tall, lean and lethal, about 6 feet 2 inches. Her skin is chalk-pale. Ice-blue veins show faintly under her collarbones. Her hair is stark black. She wears razor-edged armour of frosted titanium and obsidian ice, with a high jagged collar. A tattered white cloak trails freezing mist behind her. Her weapons are twin curved cryo-sickles.\n\nSTORY: Morana was born from the harshness of endless winter. Long ago she was married to Jarilo, god of spring and son of Perun. The marriage was made to keep peace between Perun and Veles. Then came Jarilo's betrayal and death. After that, her heart froze for ever. She no longer fights for glory. She only freezes her enemies to dust.\n\nPEOPLE: Perun — cold loyalty. She obeys his war-horn, but she never forgives him for the tragedy of her marriage. Nirbhik — his fire against her winter. Together they are a terrifying frontline pair in the god-war. Asgard — she hates them most of all. Alone, she freezes whole Asgardian vanguard ships."
-    },
-    {
-      "id": "slavic-20261225-baba-yaga",
-      "type": "add_character",
-      "title": "Baba Yaga",
-      "world": "Astraverse",
-      "target": "The Border-Witch of Dark Kishkindha",
-      "text": "Group: Slavic Mythos. Role: Witch of the borderlands, keeper of forbidden paths. Age: Unknown. Maybe older than the pantheon itself. She looks like a wiry, terrifying crone. Home: The Walking Hut, in the dark woods where Kishkindha bleeds into Slavic Nav. Power: Old witchcraft, prophecy and the forbidden paths. Status: Alive.\n\nLOOK: Baba Yaga is small and hunched, about 5 feet 4 inches, but unnervingly fast. She has iron teeth, tangled silver hair, and eyes like dead glass. She wears no soldier's armour. She wears a patchwork of blackened bone-plates, rusted ancient chains and tattered dark-leather robes, covered in glowing runic talismans. She rides a heavy rune-carved iron mortar. It hovers like a dark thruster-pod. She steers it with an iron pestle.\n\nSTORY: Baba Yaga is a pure, chaotic, neutral force of the borderlands. She answers to neither Perun nor Kishkindha. She guards forbidden paths. She devours cowards who trespass into her woods.\n\nPEOPLE: Young Nirbhik and his brother — in Nirbhik 1, the two boys stumble into her skull-fenced clearing. Young Nirbhik stares her down without flinching, to protect his brother. This impresses her, so she spares them. Then she gives a chilling prophecy about a 'rotting general' who will burn the heavens. Veles — she respects him. Koschei — she thinks he is a pathetic cheat who ran from death."
-    },
-    {
-      "id": "slavic-20261225-koschei",
-      "type": "add_character",
-      "title": "Koschei the Deathless",
-      "world": "Astraverse",
-      "target": "The Immortal Lich",
-      "text": "Group: Slavic Mythos. Role: Undead sorcerer-king who hid his own death. Age: About 35,000 years. Undead and desiccated. Home: The Iron Spire, a dead fortress at the edge of Nav. His soul is hidden far away on Buyan.. Power: Necromancy and a soul locked outside his body — he cannot truly die. Status: Undead — deathless while his soul stays hidden.\n\nLOOK: Koschei is gaunt and unnaturally tall, about 7 feet, with skeletal proportions. Ash-grey skin is stretched tight over bone. His eyes burn violet-green. He wears jagged, ribcage-styled blackened steel exo-armour, fused directly to his spine. A broken iron circlet crowns him. His cursed blade drains life-force on contact.\n\nSTORY: Koschei was once a dark Slavic sorcerer-king. He stole forge-secrets from Svarog. With them, he physically took his own mortality out of his body. His death is locked inside a needle. The needle is inside an egg. The egg is inside a duck. The duck is inside a hare. The hare is sealed in an iron chest, buried under an ancient oak on the shifting Island of Buyan. So he can be sliced in half and stitch himself back together in seconds.\n\nPEOPLE: Perun and Svarog — sworn enemy of the Slavic crown. Perun could never kill him for good, only chain him in the deep dark. Dasanan — his direct mirror. Before Dasanan uses the Kalpavriksha as external life-support, he studies or raids Koschei's soul-tether magic. He either breaks Koschei to steal his necromancy, or leaves him shattered on Buyan."
-    },
-    {
-      "id": "slavic-20261225-loc-world-oak",
-      "type": "add_location",
-      "title": "World Oak (Mir-Dub)",
-      "world": "Astraverse",
-      "target": "The tree that holds the Slavic realm",
-      "text": "The World Oak is a planet-sized tree of petrified iron and wood. It anchors the whole Slavic dimension. Its roots pierce the underworld. Its trunk holds mortal battlefields and Svarog's forge. Its crown touches the storm-skies."
-    },
-    {
-      "id": "slavic-20261225-loc-irij",
-      "type": "add_location",
-      "title": "Irij",
-      "world": "Astraverse",
-      "target": "The Storm-Crown, Perun's fortress city",
-      "text": "Irij is Perun's high fortress city, built into the upper branches of the World Oak. It is lit all the time by golden-blue lightning storms, not by bright sunlight."
-    },
-    {
-      "id": "slavic-20261225-loc-nav",
-      "type": "add_location",
-      "title": "Nav",
-      "world": "Astraverse",
-      "target": "The Drowned Underworld of Veles",
-      "text": "Nav is a pitch-black, waterlogged labyrinth. Sunken stone ruins, glowing fog and giant serpents fill it. Veles rules here."
-    },
-    {
-      "id": "slavic-20261225-loc-island-of-buyan",
-      "type": "add_location",
-      "title": "Island of Buyan",
-      "world": "Astraverse",
-      "target": "The phantom island that moves with the tides",
-      "text": "Buyan is a phantom island. It teleports across the astral oceans with the tides. The Alatyr Stone rests here — a glowing cosmic meteor-stone pulsing with raw creation energy. Koschei's soul is secretly hidden here."
-    },
-    {
-      "id": "slavic-20261225-loc-dark-borderlands",
-      "type": "add_location",
-      "title": "Dark Borderlands",
-      "world": "Astraverse",
-      "target": "Where Kishkindha bleeds into the Slavic realm",
-      "text": "The Dark Borderlands are a twisted, fog-choked forest. Here the back-edges of Kishkindha physically bleed into the Slavic realm. This is Baba Yaga's hunting ground."
-    },
-    {
-      "id": "slavic-20261225-loc-sky-forge",
-      "type": "add_location",
-      "title": "Sky-Forge",
-      "world": "Astraverse",
-      "target": "Svarog's forge in the heart of the World Oak",
-      "text": "The Sky-Forge hangs inside the burning heart of the World Oak's upper trunk. Here Svarog forges weapons that can kill god-slayers."
-    },
-    {
-      "id": "slavic-20261225-loc-arkona-citadel",
-      "type": "add_location",
-      "title": "Arkona Citadel",
-      "world": "Astraverse",
-      "target": "Svetovid's white-stone island fortress",
-      "text": "Arkona is a fortified white-stone island-bastion on the astral sea. Svetovid commands from here."
-    },
-    {
-      "id": "slavic-20261225-loc-white-wastes",
-      "type": "add_location",
-      "title": "White Wastes",
-      "world": "Astraverse",
-      "target": "Morana's frozen tundra",
-      "text": "The White Wastes are frozen tundra at the outer rim of the Slavic realm. Morana rules the killing cold here."
-    },
-    {
-      "id": "slavic-20261225-loc-walking-hut",
-      "type": "add_location",
-      "title": "Walking Hut",
-      "world": "Astraverse",
-      "target": "Baba Yaga's wandering home",
-      "text": "The Walking Hut wanders the dark shadow-woods where Kishkindha's underbelly bleeds into Slavic Nav. Baba Yaga lives here."
-    },
-    {
-      "id": "slavic-20261225-loc-iron-spire",
-      "type": "add_location",
-      "title": "Iron Spire",
-      "world": "Astraverse",
-      "target": "Koschei's dead fortress",
-      "text": "The Iron Spire is a dead fortress on the edge of Nav. Koschei rules here, but his soul is hidden far away on Buyan."
-    },
-    {
-      "id": "slavic-20261225-lore-slavic-origin-and-vedic-bloodline",
-      "type": "add_lore",
-      "title": "Slavic Origin and Vedic Bloodline",
-      "world": "Astraverse",
-      "target": "Slavic Mythos",
-      "text": "Long ago, the ancient Indo-European divine power split from the original Vedic source. The northernmost branch settled in a brutal, frost-bitten realm, anchored by a colossal World Oak. The Greeks built marble palaces. The Asgardians obsessed over golden glory. The Slavic gods were forged by iron, winter, blood oaths and survival.\n\nTheir power is a direct cousin to the Devas. Svarog carries the sky-fire of Svarga. Perun wields the thunder-wrath of Indra and Parjanya. Veles inherits the dark serpent-magic of Vritra and Vala.\n\nBecause of this shared blood, they were the first pantheon to form a blood-brotherhood with the Kishkindha gods, after the Hindu Trinity withdrew the main Devas from mortal and cosmic wars."
-    },
-    {
-      "id": "slavic-20261225-lore-asgard-rivalry",
-      "type": "add_lore",
-      "title": "Asgard Rivalry",
-      "world": "Astraverse",
-      "target": "Slavic Mythos",
-      "text": "For millennia, the Slavic realm and Asgard fought bloody border wars across the frozen astral seas. The Slavs see Asgardians as arrogant, scheming oath-breakers — especially Odin. Asgard fears the raw, unforgiving brutality of Perun's warhost. Morana hates Asgard most of all: alone, she freezes entire Asgardian vanguard ships."
-    },
-    {
-      "id": "slavic-20261225-lore-chernobog",
-      "type": "add_lore",
-      "title": "Chernobog, the Black God",
-      "world": "Astraverse",
-      "target": "Slavic Mythos",
-      "text": "VILLAIN. Chernobog is a towering, faceless entity of pure shadow, misfortune and curses. Veles is a smart ruler. Chernobog is different — he is raw entropy, a walking calamity. Even Perun refuses to wake him, unless it is truly necessary."
-    },
-    {
-      "id": "slavic-20261225-lore-viy",
-      "type": "add_lore",
-      "title": "Viy, the Underground Demon King",
-      "world": "Astraverse",
-      "target": "Slavic Mythos",
-      "text": "MONSTER. Viy is a grotesque subterranean titan. His iron-heavy eyelids hang all the way to the ground. Minor demons must hoist his eyelids open with iron pitchforks. Anything caught in his gaze has its illusions shattered, and its body turned to ash. He is a massive counter to magic users like Tishya or Bhram, if he ever enters the war."
-    },
-    {
-      "id": "slavic-20261225-lore-zmei-gorynych",
-      "type": "add_lore",
-      "title": "Zmei Gorynych",
-      "world": "Astraverse",
-      "target": "Slavic Mythos",
-      "text": "MONSTER. Zmei Gorynych is a colossal three-headed dragon. He commands both fire and storm-water. In the ancient Slavic–Asgard wars, he was used as a living siege-beast."
-    },
-    {
-      "id": "slavic-20261225-lore-the-leshy",
-      "type": "add_lore",
-      "title": "The Leshy",
-      "world": "Astraverse",
-      "target": "Slavic Mythos",
-      "text": "MONSTERS. The Leshy are tall, bark-skinned forest stalkers with glowing green eyes and backward feet. They can grow to the height of redwoods, or shrink to blades of grass. They ambush invading armies in the dark woods."
-    },
-    {
-      "id": "slavic-20261225-idea-koschei-question",
-      "type": "add_idea",
-      "title": "OPEN QUESTION: Who is the Nirbhik 1 threat?",
-      "world": "Astraverse",
-      "target": "Not decided yet",
-      "text": "NOT DECIDED YET — Suryansh will choose. Option A: Koschei the Deathless is the main villain of Nirbhik 1. Young or prime Nirbhik and Perun hunt him down across the Island of Buyan. Option B: Save Koschei for Dasanan's necromancy origin, and use Veles or Viy as the Nirbhik 1 threat instead. Neither option is canon until Suryansh decides."
-    }
-  ]
+ "commands": [
+  {
+   "id": "slavic-20261225-world",
+   "type": "add_world",
+   "title": "Astraverse",
+   "target": "Fantasy",
+   "text": "Gods, kings and old myths live again"
+  },
+  {
+   "id": "slavic-20261225-group",
+   "type": "add_group",
+   "title": "Slavic Mythos",
+   "world": "Astraverse",
+   "target": "Leader: Perun. Base: World Oak / Irij",
+   "text": "GROUP: Slavic Mythos. Leader: Perun, the Thunder King. Base: the World Oak and Irij, the Storm-Crown. Goal: survive the winter, keep every oath, and stand with Kishkindha when the god-war comes. Motto: 'Iron, winter and blood oaths — we do not break.'\n\nTHE SEVEN PILLARS: 1. Perun — Thunder King and Oath-Keeper. 2. Svarog — Celestial Blacksmith. 3. Veles — Lord of Nav, the Dark Wildcard. 4. Svetovid — Four-Headed War General. 5. Morana — Goddess of Winter and the Killing Cold. 6. Baba Yaga — Border-Witch of Dark Kishkindha. 7. Koschei the Deathless — the Immortal Lich.\n\nThey are not a happy family. Perun and Veles are eternal enemies. Morana obeys Perun but does not forgive him. Baba Yaga answers to no one. Koschei is an enemy of the crown. But all of them belong to the same frozen realm, anchored by the colossal World Oak."
+  },
+  {
+   "id": "slavic-20261225-perun",
+   "type": "add_character",
+   "title": "Perun",
+   "world": "Astraverse",
+   "target": "The Thunder King and Oath-Keeper",
+   "text": "Group: Slavic Mythos. Role: King of the Slavic gods. Age: About 45,000 years. He looks like a warlord in his late 40s. Home: Irij, the Storm-Crown, at the top of the World Oak. Power: Thunder, lightning, storms and oaths. Status: Alive.\n\nLOOK: Perun is very tall and broad, about 8 feet 2 inches. His body is heavy like stone. His hair is silver-white and swept back. His moustache and beard are thick and copper-gold. He wears matte-black plate armour made of storm-forged iron. Under it he wears dark leather. Wolf fur sits on his shoulders. Glowing amber and blue lines run on his armour. Lightning moves in these lines. His weapon is a big double-headed battle-axe of lightning. He carries it on his back.\n\nSTORY: Perun is the supreme king of the Slavic gods. He won his throne by driving Veles, the serpent god, down into the underworld. Long ago, he fought beside Nirbhik's father in the border wars. There they made a blood oath. That oath joined the Slavic gods and Kishkindha like brothers. It can never be broken.\n\nPEOPLE: Nirbhik — Perun is his strict uncle. He trains Nirbhik in stance and willpower, with tough love. Svarog — Perun respects him deeply. Svarog is his elder and his weapons-maker. Veles — his bitter enemy for all time. Still, both obey the old cosmic laws. Svetovid and Morana — his two most deadly war commanders."
+  },
+  {
+   "id": "slavic-20261225-svarog",
+   "type": "add_character",
+   "title": "Svarog",
+   "world": "Astraverse",
+   "target": "The Celestial Blacksmith",
+   "text": "Group: Slavic Mythos. Role: God of the sky-fire and the forge. Age: Primordial, more than 100,000 years. He looks like a massive elder in his 60s. Home: The Sky-Forge, inside the burning heart of the World Oak's upper trunk. Power: Sky-fire, celestial iron and god-killing weapons. Status: Alive.\n\nLOOK: Svarog is colossal, about 9 feet 4 inches. He is built like a living anvil. His forearms are thicker than tree trunks. His skin is dark with soot. His eyes glow amber, like a furnace. Molten sparks drift in his heavy braided iron-grey beard. He wears a blackened-bronze forge apron that can bear great heat, and segmented forge-armour. His brass gauntlets glow white-hot when he strikes metal.\n\nSTORY: Svarog is the oldest living Slavic god. He hammered the firmament — the sky roof — of their realm into shape. He gave celestial iron to the gods. His son Dazhbog, the Slavic sun god, died in an early battle. After that, Svarog became cold and quiet. Now he gives all his time to one work: forging weapons that can kill god-slayers.\n\nPEOPLE: Perun — his trusted king, who protects the forge. Nirbhik — Svarog respects the fire in Nirbhik's blood. He repairs and upgrades Nirbhik's Divine Fire Gada for the coming war. Koschei — Svarog hates him. Koschei stole forbidden metal-work from this forge to lock away his own soul."
+  },
+  {
+   "id": "slavic-20261225-veles",
+   "type": "add_character",
+   "title": "Veles",
+   "world": "Astraverse",
+   "target": "Lord of Nav, the Dark Wildcard",
+   "text": "Group: Slavic Mythos. Role: God of the underworld, magic, wealth and oaths. Age: About 44,000 years. He looks lean and sharp, in his mid-40s. Home: Nav, the drowned underworld around the roots of the World Oak. Power: Dark magic, water, shadow, oaths and shape-changing. Status: Alive.\n\nLOOK: In human form Veles is about 7 feet 8 inches, lean and predatory. His skin is pale and his face is sharp. He can change shape into a 25-foot dire bear, or a 100-foot black serpent. Heavy curved obsidian horns are part of his sleek dark-scale armour. Living dark moss and silver oath-chains are woven into it. His weapon is a twisted staff of iron and bone. It can bend shadows and water.\n\nSTORY: Veles is the god of the underworld, magic, wealth and oaths. Again and again he raided Perun's sky-realm. He did it from pride, and from hunger for dominion. Their fights made storms that shook the cosmos. Honour means nothing to him. Only survival and power matter.\n\nPEOPLE: Perun — his mortal enemy. But when Dasanan's temple-ships break into the World Oak, they must make a tense truce. Baba Yaga — an old underworld acquaintance. They trade secrets. They never trust each other. Dasanan — Veles is tempted to make a deal with him for power. Then he learns Dasanan wants to wipe out all gods. So Veles makes a brutal, desperate last stand."
+  },
+  {
+   "id": "slavic-20261225-svetovid",
+   "type": "add_character",
+   "title": "Svetovid",
+   "world": "Astraverse",
+   "target": "The Four-Headed War General",
+   "text": "Group: Slavic Mythos. Role: Supreme war general of the West Slavs. Age: About 30,000 years. Ageless, like a statue. Home: Arkona Citadel, a white-stone island fortress on the astral sea. Power: Sees all four directions, and a little ahead in time. Status: Alive — killed by Bhram in the god-war (his tragedy).\n\nLOOK: Svetovid is a towering monolith, about 8 feet 6 inches. He stands straight, like a perfect soldier. He has four calm faces. They look north, south, east and west. The faces sit inside a sleek split-visored helm of brushed silver and white ceramic. He wears white and gunmetal plate armour, with four scabbards on his shoulders. His weapons are a massive rune-etched greatsword and a high-tension recurve bow.\n\nSTORY: Svetovid is the greatest battlefield strategist of the West Slavs. His four faces see every angle of space. They also see slightly ahead in time. So in thirty thousand years, he has never been ambushed or outflanked.\n\nPEOPLE: Perun — Svetovid is his fiercely loyal chief general. Morana — cold, professional war-partners. They plan winter sieges together. Dasanan and Bhram — his tragedy. Dasanan's strategist Bhram breaks Svetovid's four-way sight and kills him. His death proves to the whole cosmos that no god is safe."
+  },
+  {
+   "id": "slavic-20261225-morana",
+   "type": "add_character",
+   "title": "Morana",
+   "world": "Astraverse",
+   "target": "Goddess of Winter and the Killing Cold",
+   "text": "Group: Slavic Mythos. Role: Goddess of winter and deathly cold. Age: About 22,000 years. She looks sharp and royal, in her early 30s. Home: The White Wastes, frozen tundra at the outer rim of the Slavic realm. Power: Killing cold, ice and winter storms. Status: Alive.\n\nLOOK: Morana is tall, lean and lethal, about 6 feet 2 inches. Her skin is chalk-pale. Ice-blue veins show faintly under her collarbones. Her hair is stark black. She wears razor-edged armour of frosted titanium and obsidian ice, with a high jagged collar. A tattered white cloak trails freezing mist behind her. Her weapons are twin curved cryo-sickles.\n\nSTORY: Morana was born from the harshness of endless winter. Long ago she was married to Jarilo, god of spring and son of Perun. The marriage was made to keep peace between Perun and Veles. Then came Jarilo's betrayal and death. After that, her heart froze for ever. She no longer fights for glory. She only freezes her enemies to dust.\n\nPEOPLE: Perun — cold loyalty. She obeys his war-horn, but she never forgives him for the tragedy of her marriage. Nirbhik — his fire against her winter. Together they are a terrifying frontline pair in the god-war. Asgard — she hates them most of all. Alone, she freezes whole Asgardian vanguard ships."
+  },
+  {
+   "id": "slavic-20261225-baba-yaga",
+   "type": "add_character",
+   "title": "Baba Yaga",
+   "world": "Astraverse",
+   "target": "The Border-Witch of Dark Kishkindha",
+   "text": "Group: Slavic Mythos. Role: Witch of the borderlands, keeper of forbidden paths. Age: Unknown. Maybe older than the pantheon itself. She looks like a wiry, terrifying crone. Home: The Walking Hut, in the dark woods where Kishkindha bleeds into Slavic Nav. Power: Old witchcraft, prophecy and the forbidden paths. Status: Alive.\n\nLOOK: Baba Yaga is small and hunched, about 5 feet 4 inches, but unnervingly fast. She has iron teeth, tangled silver hair, and eyes like dead glass. She wears no soldier's armour. She wears a patchwork of blackened bone-plates, rusted ancient chains and tattered dark-leather robes, covered in glowing runic talismans. She rides a heavy rune-carved iron mortar. It hovers like a dark thruster-pod. She steers it with an iron pestle.\n\nSTORY: Baba Yaga is a pure, chaotic, neutral force of the borderlands. She answers to neither Perun nor Kishkindha. She guards forbidden paths. She devours cowards who trespass into her woods.\n\nPEOPLE: Young Nirbhik and his brother — in Nirbhik 1, the two boys stumble into her skull-fenced clearing. Young Nirbhik stares her down without flinching, to protect his brother. This impresses her, so she spares them. Then she gives a chilling prophecy about a 'rotting general' who will burn the heavens. Veles — she respects him. Koschei — she thinks he is a pathetic cheat who ran from death."
+  },
+  {
+   "id": "slavic-20261225-koschei",
+   "type": "add_character",
+   "title": "Koschei the Deathless",
+   "world": "Astraverse",
+   "target": "The Immortal Lich",
+   "text": "Group: Slavic Mythos. Role: Undead sorcerer-king who hid his own death. Age: About 35,000 years. Undead and desiccated. Home: The Iron Spire, a dead fortress at the edge of Nav. His soul is hidden far away on Buyan.. Power: Necromancy and a soul locked outside his body — he cannot truly die. Status: Undead — deathless while his soul stays hidden.\n\nLOOK: Koschei is gaunt and unnaturally tall, about 7 feet, with skeletal proportions. Ash-grey skin is stretched tight over bone. His eyes burn violet-green. He wears jagged, ribcage-styled blackened steel exo-armour, fused directly to his spine. A broken iron circlet crowns him. His cursed blade drains life-force on contact.\n\nSTORY: Koschei was once a dark Slavic sorcerer-king. He stole forge-secrets from Svarog. With them, he physically took his own mortality out of his body. His death is locked inside a needle. The needle is inside an egg. The egg is inside a duck. The duck is inside a hare. The hare is sealed in an iron chest, buried under an ancient oak on the shifting Island of Buyan. So he can be sliced in half and stitch himself back together in seconds.\n\nPEOPLE: Perun and Svarog — sworn enemy of the Slavic crown. Perun could never kill him for good, only chain him in the deep dark. Dasanan — his direct mirror. Before Dasanan uses the Kalpavriksha as external life-support, he studies or raids Koschei's soul-tether magic. He either breaks Koschei to steal his necromancy, or leaves him shattered on Buyan."
+  },
+  {
+   "id": "slavic-20261225-loc-world-oak",
+   "type": "add_location",
+   "title": "World Oak (Mir-Dub)",
+   "world": "Astraverse",
+   "target": "The tree that holds the Slavic realm",
+   "text": "The World Oak is a planet-sized tree of petrified iron and wood. It anchors the whole Slavic dimension. Its roots pierce the underworld. Its trunk holds mortal battlefields and Svarog's forge. Its crown touches the storm-skies."
+  },
+  {
+   "id": "slavic-20261225-loc-irij",
+   "type": "add_location",
+   "title": "Irij",
+   "world": "Astraverse",
+   "target": "The Storm-Crown, Perun's fortress city",
+   "text": "Irij is Perun's high fortress city, built into the upper branches of the World Oak. It is lit all the time by golden-blue lightning storms, not by bright sunlight."
+  },
+  {
+   "id": "slavic-20261225-loc-nav",
+   "type": "add_location",
+   "title": "Nav",
+   "world": "Astraverse",
+   "target": "The Drowned Underworld of Veles",
+   "text": "Nav is a pitch-black, waterlogged labyrinth. Sunken stone ruins, glowing fog and giant serpents fill it. Veles rules here."
+  },
+  {
+   "id": "slavic-20261225-loc-island-of-buyan",
+   "type": "add_location",
+   "title": "Island of Buyan",
+   "world": "Astraverse",
+   "target": "The phantom island that moves with the tides",
+   "text": "Buyan is a phantom island. It teleports across the astral oceans with the tides. The Alatyr Stone rests here — a glowing cosmic meteor-stone pulsing with raw creation energy. Koschei's soul is secretly hidden here."
+  },
+  {
+   "id": "slavic-20261225-loc-dark-borderlands",
+   "type": "add_location",
+   "title": "Dark Borderlands",
+   "world": "Astraverse",
+   "target": "Where Kishkindha bleeds into the Slavic realm",
+   "text": "The Dark Borderlands are a twisted, fog-choked forest. Here the back-edges of Kishkindha physically bleed into the Slavic realm. This is Baba Yaga's hunting ground."
+  },
+  {
+   "id": "slavic-20261225-loc-sky-forge",
+   "type": "add_location",
+   "title": "Sky-Forge",
+   "world": "Astraverse",
+   "target": "Svarog's forge in the heart of the World Oak",
+   "text": "The Sky-Forge hangs inside the burning heart of the World Oak's upper trunk. Here Svarog forges weapons that can kill god-slayers."
+  },
+  {
+   "id": "slavic-20261225-loc-arkona-citadel",
+   "type": "add_location",
+   "title": "Arkona Citadel",
+   "world": "Astraverse",
+   "target": "Svetovid's white-stone island fortress",
+   "text": "Arkona is a fortified white-stone island-bastion on the astral sea. Svetovid commands from here."
+  },
+  {
+   "id": "slavic-20261225-loc-white-wastes",
+   "type": "add_location",
+   "title": "White Wastes",
+   "world": "Astraverse",
+   "target": "Morana's frozen tundra",
+   "text": "The White Wastes are frozen tundra at the outer rim of the Slavic realm. Morana rules the killing cold here."
+  },
+  {
+   "id": "slavic-20261225-loc-walking-hut",
+   "type": "add_location",
+   "title": "Walking Hut",
+   "world": "Astraverse",
+   "target": "Baba Yaga's wandering home",
+   "text": "The Walking Hut wanders the dark shadow-woods where Kishkindha's underbelly bleeds into Slavic Nav. Baba Yaga lives here."
+  },
+  {
+   "id": "slavic-20261225-loc-iron-spire",
+   "type": "add_location",
+   "title": "Iron Spire",
+   "world": "Astraverse",
+   "target": "Koschei's dead fortress",
+   "text": "The Iron Spire is a dead fortress on the edge of Nav. Koschei rules here, but his soul is hidden far away on Buyan."
+  },
+  {
+   "id": "slavic-20261225-lore-slavic-origin-and-vedic-bloodline",
+   "type": "add_lore",
+   "title": "Slavic Origin and Vedic Bloodline",
+   "world": "Astraverse",
+   "target": "Slavic Mythos",
+   "text": "Long ago, the ancient Indo-European divine power split from the original Vedic source. The northernmost branch settled in a brutal, frost-bitten realm, anchored by a colossal World Oak. The Greeks built marble palaces. The Asgardians obsessed over golden glory. The Slavic gods were forged by iron, winter, blood oaths and survival.\n\nTheir power is a direct cousin to the Devas. Svarog carries the sky-fire of Svarga. Perun wields the thunder-wrath of Indra and Parjanya. Veles inherits the dark serpent-magic of Vritra and Vala.\n\nBecause of this shared blood, they were the first pantheon to form a blood-brotherhood with the Kishkindha gods, after the Hindu Trinity withdrew the main Devas from mortal and cosmic wars."
+  },
+  {
+   "id": "slavic-20261225-lore-asgard-rivalry",
+   "type": "add_lore",
+   "title": "Asgard Rivalry",
+   "world": "Astraverse",
+   "target": "Slavic Mythos",
+   "text": "For millennia, the Slavic realm and Asgard fought bloody border wars across the frozen astral seas. The Slavs see Asgardians as arrogant, scheming oath-breakers — especially Odin. Asgard fears the raw, unforgiving brutality of Perun's warhost. Morana hates Asgard most of all: alone, she freezes entire Asgardian vanguard ships."
+  },
+  {
+   "id": "slavic-20261225-lore-chernobog",
+   "type": "add_lore",
+   "title": "Chernobog, the Black God",
+   "world": "Astraverse",
+   "target": "Slavic Mythos",
+   "text": "VILLAIN. Chernobog is a towering, faceless entity of pure shadow, misfortune and curses. Veles is a smart ruler. Chernobog is different — he is raw entropy, a walking calamity. Even Perun refuses to wake him, unless it is truly necessary."
+  },
+  {
+   "id": "slavic-20261225-lore-viy",
+   "type": "add_lore",
+   "title": "Viy, the Underground Demon King",
+   "world": "Astraverse",
+   "target": "Slavic Mythos",
+   "text": "MONSTER. Viy is a grotesque subterranean titan. His iron-heavy eyelids hang all the way to the ground. Minor demons must hoist his eyelids open with iron pitchforks. Anything caught in his gaze has its illusions shattered, and its body turned to ash. He is a massive counter to magic users like Tishya or Bhram, if he ever enters the war."
+  },
+  {
+   "id": "slavic-20261225-lore-zmei-gorynych",
+   "type": "add_lore",
+   "title": "Zmei Gorynych",
+   "world": "Astraverse",
+   "target": "Slavic Mythos",
+   "text": "MONSTER. Zmei Gorynych is a colossal three-headed dragon. He commands both fire and storm-water. In the ancient Slavic–Asgard wars, he was used as a living siege-beast."
+  },
+  {
+   "id": "slavic-20261225-lore-the-leshy",
+   "type": "add_lore",
+   "title": "The Leshy",
+   "world": "Astraverse",
+   "target": "Slavic Mythos",
+   "text": "MONSTERS. The Leshy are tall, bark-skinned forest stalkers with glowing green eyes and backward feet. They can grow to the height of redwoods, or shrink to blades of grass. They ambush invading armies in the dark woods."
+  },
+  {
+   "id": "slavic-20261225-idea-koschei-question",
+   "type": "add_idea",
+   "title": "OPEN QUESTION: Who is the Nirbhik 1 threat?",
+   "world": "Astraverse",
+   "target": "Not decided yet",
+   "text": "NOT DECIDED YET — Suryansh will choose. Option A: Koschei the Deathless is the main villain of Nirbhik 1. Young or prime Nirbhik and Perun hunt him down across the Island of Buyan. Option B: Save Koschei for Dasanan's necromancy origin, and use Veles or Viy as the Nirbhik 1 threat instead. Neither option is canon until Suryansh decides."
+  },
+  {
+   "id": "celtic-20261225-group",
+   "type": "add_group",
+   "title": "Celtic Mythos",
+   "world": "Astraverse",
+   "target": "Leaders: Nuada and Lugh. Base: Tír na nÓg / Tara Spire",
+   "text": "GROUP: Celtic Mythos. Leaders: Nuada, the Silver-Handed King, and Lugh, who commands the warhost. Base: Tír na nÓg and Tara Spire. Goal: guard the hidden realms, keep the mist veils standing, and meet fate on their own terms. Motto: 'In mist we hide, in fate we strike.'\n\nTHE SEVEN PILLARS: 1. Lugh — Master of All Arts. 2. The Morrígan — Phantom Queen of War and Fate. 3. The Dagda — All-Father and Earth-Shaker. 4. Nuada Airgetlám — the Silver-Handed King. 5. Cernunnos — Horned Lord of the Deep Wilds. 6. Manannán mac Lir — Lord of the Mists and Hidden Realms. 7. Balor of the Evil Eye — the Fomorian Tyrant.\n\nThey are masters of mist, craftsmanship, shapeshifting and battlefield fate. But one of the seven is their oldest enemy. Balor is no ally. He is the tyrant they drove into the sea, and the grandfather Lugh is destined to kill."
+  },
+  {
+   "id": "celtic-20261225-lugh",
+   "type": "add_character",
+   "title": "Lugh",
+   "world": "Astraverse",
+   "target": "Samildánach — Master of All Arts",
+   "text": "Group: Celtic Mythos. Role: Warrior-prince and commander of the Celtic warhost. Age: About 18,000 years. He looks like a sharp warrior-prince in his late 20s. Species: Tuatha Dé Danann and Fomorian blood. Home: Tara Spire, the high citadel of Tír na nÓg. Power: Every art: combat, smithing, strategy and magic. His solar lance never misses.. Status: Alive\n\nLugh has mastered every art. He was hidden as a child because of a prophecy. Now he commands the Celtic warhost.\n\nLOOK: Lugh is lean and lethal, about 6 feet 4 inches. His eyes are piercing amber. His dark-auburn hair is shaved close on the sides. He wears sleek segmented tactical armour of burnished bronze and dark emerald. Swirling solar knotwork is engraved on it. It channels kinetic heat. His weapon is Gáe Assail, a collapsible spear-length solar lance. When thrown, it blazes white-gold and never misses its mark.\n\nSTORY: Lugh was born of both Tuatha Dé Danann and Fomorian blood. He is Balor's grandson. A prophecy said he would kill his grandfather. So he was hidden away as a child. Raised in secret, he mastered every discipline — combat, smithing, strategy and magic. In time, he took command of the Celtic warhost.\n\nPEOPLE: Manannán mac Lir — his foster-father and mentor. He trained Lugh in stealth and weapons. Balor — his tyrannical grandfather and blood-nemesis. Nuada — Lugh is deeply loyal to the older king. Nuada willingly stepped aside to let Lugh lead during their darkest war. Inti and Nirbhik — natural cosmic allies. Lugh respects Inti as a fellow solar warrior. He pairs effortlessly with Nirbhik in fast-paced combat."
+  },
+  {
+   "id": "celtic-20261225-morrigan",
+   "type": "add_character",
+   "title": "The Morrígan",
+   "world": "Astraverse",
+   "target": "The Phantom Queen of War and Fate",
+   "text": "Group: Celtic Mythos. Role: Goddess of war and fate. Age: Primordial, more than 50,000 years. She looks ageless, in her mid-30s. Species: Tuatha Dé Danann. Home: Oweynagat, the Rift-Caverns at the edge of the Celtic Otherworld. Power: Battlefield fate, ravens, dread-hexes that break enemy morale. Status: Alive\n\nThe Morrígan does not just fight in wars. She decides who walks off the battlefield alive.\n\nLOOK: The Morrígan is tall and razor-thin, about 6 feet 1 inch. Her skin is pale. Her eyes are pitch-black. Her hair is jet-black. She wears matte-obsidian feather-plated tactical armour. When she moves, it shifts into a storm of black ravens. A tattered charcoal mantle drapes over her. She fights with twin curved war-spears and sonic dread-hexes that break enemy morale.\n\nSTORY: She does not just fight in wars. She decides who walks off the battlefield alive. She is known as the Washer at the Ford. She appears before doomed warriors, washing their blood-soaked armour in phantom water, hours before they die.\n\nPEOPLE: The Dagda — an ancient, intense, complicated bond. They are equals. They meet once a year at Samhain to align the realm's fate. Lugh — she respects his skill, though she constantly tests his nerve. Baba Yaga and Morana — cross-pantheon mirrors. Baba Yaga is one of the few beings The Morrígan speaks to as a peer. Dasanan and Bhram — a terrifying tactical matchup. She is the first Celtic god to foresee Dasanan's coming slaughter. She is the only one who can see straight through Bhram's sensory illusions."
+  },
+  {
+   "id": "celtic-20261225-dagda",
+   "type": "add_character",
+   "title": "The Dagda",
+   "world": "Astraverse",
+   "target": "The All-Father and Earth-Shaker",
+   "text": "Group: Celtic Mythos. Role: All-Father, oldest heavyweight of the Tuatha Dé Danann. Age: About 60,000 years. He looks like a weathered massive giant in his 50s. Species: Tuatha Dé Danann. Home: Brú na Bóinne, a megalithic fortress inside an ancient green hill. Power: Earth-shaking strength. His club kills with one end and resurrects with the other.. Status: Alive\n\nThe Dagda looks like a rough brawler, not a sleek king. Enemies underestimate him. Then he flattens a whole battalion with one swing.\n\nLOOK: The Dagda is a titan, about 8 feet 10 inches. He is barrel-chested, with thick forearms and a rough braided brown-gray beard. He rejects royal gold. He wears heavy weathered-granite and riveted dark-iron brigandine armour over thick tactical leather. It is built to tank direct hits. He carries a colossal iron-banded dual-end great club. The jagged black-iron end shatters skulls and kills instantly. The glowing emerald-runed end resurrects fallen allies on contact.\n\nSTORY: He is the oldest, strongest heavyweight of the Tuatha Dé Danann. Enemies constantly underestimate him. He looks like a rough-hewn brawler rather than a sleek king — right until he flattens an entire battalion with one swing.\n\nPEOPLE: The Morrígan — his fierce counterpart and confidante. Nirbhik — instant brotherhood. Two heavy-hitting, blunt-weapon powerhouses, Gada against Great Club, who laugh in the middle of impossible odds. Perun — mutual grudging respect between two no-nonsense head gods. Dasanan — a high-priority target. Because the Dagda's club can reverse death, Dasanan hunts him down early in the God-War, to strip the gods of their healer-reviver."
+  },
+  {
+   "id": "celtic-20261225-nuada-airgetlam",
+   "type": "add_character",
+   "title": "Nuada Airgetlám",
+   "world": "Astraverse",
+   "target": "The Silver-Handed King",
+   "text": "Group: Celtic Mythos. Role: Original king of the Tuatha Dé Danann, frontline sword. Age: About 42,000 years. He looks scarred and regal, in his early 40s. Species: Tuatha Dé Danann. Home: Falias, the northern stone bastion of the Tuatha Dé Danann. Power: The Sword of Light, whose strikes cannot be blocked. A living silver arm.. Status: Alive — killed by Balor in the God-War (Act 2 turning point)\n\nNuada lost his arm and still served. He stepped aside for Lugh without jealousy. Duty comes before ego.\n\nLOOK: Nuada has a towering, disciplined soldier's frame, about 6 feet 8 inches. His dark hair is streaked with silver. His eyes are calm steel-gray. He wears brushed-titanium and deep-navy royal plate armour with clean geometric lines. His entire right arm, from the shoulder down, is a living liquid-silver prosthetic, forged by divine healers. It can morph its grip and parry cosmic blades. He wields Claíomh Solais, the Sword of Light — a high-energy radiant broadsword whose strikes cannot be blocked.\n\nSTORY: Nuada is the original king. He led the Tuatha Dé Danann to victory, losing his right arm in battle against the ancient giants. He did not cling to his throne out of ego. He stepped aside for Lugh when the realm needed a younger general. He kept serving as its fiercest frontline sword.\n\nPEOPLE: Lugh — Nuada mentors him in leadership. There is zero jealousy between them. Balor — his ultimate executioner. In classic myth, Balor kills Nuada before Lugh avenges him. That makes a brutal Act 2 turning point in the God-War. Tyr of the Norse and Svetovid of the Slavs — direct spiritual brothers. Scarred war veterans who fight purely for duty and honour."
+  },
+  {
+   "id": "celtic-20261225-cernunnos",
+   "type": "add_character",
+   "title": "Cernunnos",
+   "world": "Astraverse",
+   "target": "The Horned Lord of the Deep Wilds",
+   "text": "Group: Celtic Mythos. Role: Primal lord of the wild, beasts and deep earth. Age: Primordial, more than 80,000 years. Ageless and feral. Species: Tuatha Dé Danann — primal wild god. Home: The Antlered Grove, the untamed deep forests of the Otherworld. Power: Apex beasts, deep-earth roots, the cycle of predator and prey. Status: Alive\n\nCernunnos serves no king and no underworld. He is the raw, primal force of the wild itself.\n\nLOOK: Cernunnos has a massive, imposing silhouette, about 8 feet 4 inches. He is crowned with four-foot-wide obsidian-and-bone stag antlers. His skin is bark-textured and bronzed. His eyes glow forest-green. He wears bio-organic blackened bronze and living dark-wood tactical armour. A heavy twisted-gold torc is locked around his throat. A massive horned serpent is coiled around his left gauntlet.\n\nSTORY: He is neither fully aligned with the kings nor with the Underworld. Cernunnos is the raw, primal force of the wild. He commands apex beasts, deep-earth roots, and the cycle of predator and prey.\n\nPEOPLE: Aranya of Nandanvan — ancient cosmic counterparts. Aranya guards the divine Panchavriksha in regal order. Cernunnos rules the untamed wilderness. If Aranya falls to Dasanan, Cernunnos feels the death of Nandanvan across dimensions. Dronagiri and Tishya's father — Cernunnos respects the herbalists of Dronagiri. He shares ancient root-paths with them. Veles of the Slavs — old rivals and occasional trading partners. Both are horned lords of beasts and the deep earth."
+  },
+  {
+   "id": "celtic-20261225-manannan-mac-lir",
+   "type": "add_character",
+   "title": "Manannán mac Lir",
+   "world": "Astraverse",
+   "target": "Lord of the Mists and Hidden Realms",
+   "text": "Group: Celtic Mythos. Role: Master of mists, hidden realms and astral seas. Age: About 50,000 years. He looks sharp, calm and enigmatic, in his late 40s. Species: Tuatha Dé Danann. Home: Emain Ablach, the hidden mist-shrouded Isle of Apples. Power: Dimensional camouflage, mist veils that hide whole fleets, Fragarach the truth blade. Status: Alive — his fall makes the veils fail in the God-War\n\nManannán hides realms that cannot survive open war. His mists kept whole kingdoms safe for millennia.\n\nLOOK: Manannán is tall and fluid, about 6 feet 5 inches. His hair is storm-gray. His eyes are like deep ocean water. He wears dark sea-teal and brushed-gunmetal scale-weave armour, engineered for both space and deep pressure. Around him wraps the Féth Fíada, a shifting, holographic-like Cloak of Mists. It bends light and renders him, or entire fleets, invisible. He wields Fragarach, the Answerer — a sleek blade that cuts through any armour and forces anyone pinned by it to speak the truth.\n\nSTORY: He is the master of dimensional camouflage and astral seas. He is the strategist who hides realms that cannot survive open war. He ferries souls and artifacts across hidden ocean-rifts.\n\nPEOPLE: Lugh — his adoptive son and pride. Matand, of Earth's Gujarat underwater realm — old oceanic allies. Manannán originally helped weave the mist-wards that kept Matand's kingdom, Dronagiri and the Kalash hidden from Dasanan's sensors for millennia. The Astras, indirectly — his disappearance or death during the God-War is the exact reason those dimensional veils finally start failing. That failure allows Dasanan's Demon Vaidya to locate Dronagiri."
+  },
+  {
+   "id": "celtic-20261225-balor-of-the-evil-eye",
+   "type": "add_character",
+   "title": "Balor of the Evil Eye",
+   "world": "Astraverse",
+   "target": "The Fomorian Tyrant",
+   "text": "Group: Celtic Mythos. Role: Warlord of the Fomorians, main villain. Age: Primordial, more than 70,000 years. Species: Fomorian. Home: Tory Abyss, a black-stone fortress above a boiling dark sea. Power: The Evil Eye: a beam of molecular-disintegrating death energy. Status: Alive — destined to fall to Lugh\n\nBalor enslaved the early Celtic realm. His one great eye can unmake anything it looks at.\n\nLOOK: Balor is a colossal, hunched monstrosity, about 12 feet 6 inches. His flesh is gray and barnacle-scarred. He wears brutal, rusted dark-steel siege armour, bolted directly into his hide. Across his forehead sits a single, massive, furnace-glowing eye. It is sealed behind a heavy mechanical iron-plate eyelid visor, rigged with chains. Servants, or hydraulic locks, must hoist it open. When opened, the eye fires a continuous beam of molecular-disintegrating death energy.\n\nSTORY: Balor is the warlord of the monstrous Fomorians. They enslaved the early Celtic realm, until the Tuatha Dé Danann drove them into the sea-abyss. A prophecy said he would die at his grandson's hand. Obsessed with it, he became paranoid, ruthless and utterly destructive.\n\nPEOPLE: Lugh — his hated grandson, destined to drive a solar spear straight through Balor's Evil Eye. Nuada — Balor kills him on the battlefield, in a devastating show of raw power. Dasanan — the ultimate villain wildcard. Dasanan does not respect Balor, but he uses him. He unleashes Balor and the Fomorian hordes as a battering ram to break the Celtic defence lines, before Dasanan wipes out the survivors."
+  },
+  {
+   "id": "celtic-20261225-loc-tir-na-nog",
+   "type": "add_location",
+   "title": "Tír na nÓg",
+   "world": "Astraverse",
+   "target": "Land of the Ever-Young",
+   "text": "Tír na nÓg is a luminous, emerald-and-mist dimension. Aging and rot cannot touch it. Towering spiral stone citadels and glowing silver rivers fill it.\n\nType: Luminous mist dimension. Region: Celtic Otherworld. Ruler: Tuatha Dé Danann. Danger: Medium. Magic: Mist, craft, shapeshifting and fate. Known for: No aging, no rot, spiral citadels, silver rivers."
+  },
+  {
+   "id": "celtic-20261225-loc-tara-spire",
+   "type": "add_location",
+   "title": "Tara Spire",
+   "world": "Astraverse",
+   "target": "Lugh's high citadel",
+   "text": "Tara Spire is the high citadel of Tír na nÓg. Lugh commands the Celtic warhost from here.\n\nType: High citadel. Region: Tír na nÓg. Ruler: Lugh. Danger: High. Magic: Solar knotwork and war-craft. Known for: Seat of the Celtic warhost commander."
+  },
+  {
+   "id": "celtic-20261225-loc-emain-ablach",
+   "type": "add_location",
+   "title": "Emain Ablach",
+   "world": "Astraverse",
+   "target": "The Isle of Apples",
+   "text": "Emain Ablach is Manannán's moving sanctuary. It is invisible to outsiders, unless he parts the mists. Ancient vaults and healing orchards are housed here.\n\nType: Moving hidden sanctuary. Region: Astral seas, hidden by mist. Ruler: Manannán mac Lir. Danger: High. Magic: Mist veils, healing orchards. Known for: Invisible unless Manannán parts the mists."
+  },
+  {
+   "id": "celtic-20261225-loc-bru-na-boinne",
+   "type": "add_location",
+   "title": "Brú na Bóinne",
+   "world": "Astraverse",
+   "target": "The Dagda's hill fortress",
+   "text": "Brú na Bóinne is the Dagda's subterranean war-fortress. It hides beneath massive grass-covered megalithic mounds. Glowing spiral-carved standing stones line it.\n\nType: Subterranean megalithic fortress. Region: Beneath grass-covered mounds. Ruler: The Dagda. Danger: High. Magic: Earth power and spiral stones. Known for: Glowing spiral-carved standing stones."
+  },
+  {
+   "id": "celtic-20261225-loc-oweynagat",
+   "type": "add_location",
+   "title": "Oweynagat",
+   "world": "Astraverse",
+   "target": "The Rift-Caverns",
+   "text": "Oweynagat is a jagged, freezing fissure. The Morrígan's ravens gather here. Here the Celtic realm bleeds into the underworld.\n\nType: Freezing fissure and caverns. Region: Edge of the Celtic Otherworld. Ruler: The Morrígan. Danger: Extreme. Magic: Fate, ravens, underworld bleed. Known for: Where The Morrígan's ravens gather."
+  },
+  {
+   "id": "celtic-20261225-loc-tory-abyss",
+   "type": "add_location",
+   "title": "Tory Abyss",
+   "world": "Astraverse",
+   "target": "Balor's sea-citadel",
+   "text": "Tory Abyss is a jagged, storm-lashed black-stone fortress. It rises from a boiling dark sea. Balor and the Fomorians rule here.\n\nType: Obsidian sea-citadel. Region: Boiling dark sea. Ruler: Balor of the Evil Eye. Danger: Extreme. Magic: The Evil Eye and Fomorian hordes. Known for: Storm-wracked fortress of the Fomorians."
+  },
+  {
+   "id": "celtic-20261225-loc-falias",
+   "type": "add_location",
+   "title": "Falias",
+   "world": "Astraverse",
+   "target": "Nuada's northern bastion",
+   "text": "Falias is the northern stone bastion of the Tuatha Dé Danann. Nuada, the Silver-Handed King, holds it.\n\nType: Northern stone bastion. Region: North of the Tuatha Dé Danann realm. Ruler: Nuada Airgetlám. Danger: High. Magic: Sword of Light. Known for: Seat of the Silver-Handed King."
+  },
+  {
+   "id": "celtic-20261225-loc-the-antlered-grove",
+   "type": "add_location",
+   "title": "The Antlered Grove",
+   "world": "Astraverse",
+   "target": "Cernunnos's deep wilds",
+   "text": "The Antlered Grove is the untamed, bioluminescent deep forest of the Otherworld. Cernunnos rules the wild here.\n\nType: Bioluminescent deep forest. Region: The Otherworld wilds. Ruler: Cernunnos. Danger: Extreme. Magic: Beasts, roots, predator and prey. Known for: Untamed forests that glow in the dark."
+  },
+  {
+   "id": "celtic-20261225-lore-celtic-origin-and-the-mist-pact",
+   "type": "add_lore",
+   "title": "Celtic Origin and the Mist Pact",
+   "world": "Astraverse",
+   "target": "Celtic Mythos",
+   "text": "Like the Slavs and the Norse, the Tuatha Dé Danann split from the original Indo-European Vedic source. Asgard chased golden war-glory. The Slavs forged themselves in winter iron. The Celts became masters of mist, craftsmanship, shapeshifting and battlefield fate.\n\nTheir power leans into the living earth and hidden dimensions. So the Celtic realm kept quiet, centuries-old alliances with Nandanvan of Aranya, with Dronagiri of Tishya's lineage, and with Matand's underwater kingdom."
+  },
+  {
+   "id": "celtic-20261225-lore-the-fomorian-scar",
+   "type": "add_lore",
+   "title": "The Fomorian Scar",
+   "world": "Astraverse",
+   "target": "Celtic Mythos",
+   "text": "Long before Dasanan arrived, the Tuatha Dé Danann were hardened by a brutal civil war. Their enemy was the Fomorians — primordial, deformed sea-titans led by Balor.\n\nThat war taught the Celts hard lessons. Fight dirty. Rely on illusions. Value lethal precision over brute numbers."
+  },
+  {
+   "id": "celtic-20261225-lore-cu-chulainn-the-hound-of-ulster",
+   "type": "add_lore",
+   "title": "Cú Chulainn, the Hound of Ulster",
+   "world": "Astraverse",
+   "target": "Celtic Mythos",
+   "text": "WILDCARD. Cú Chulainn is Lugh's demigod son. He is a sleek, young spear-fighter.\n\nWhen pushed to the edge, he triggers the Ríastrad, the Warp Spasm. His body physically twists into a terrifying, unstoppable berserker monster."
+  },
+  {
+   "id": "celtic-20261225-lore-the-fomorians",
+   "type": "add_lore",
+   "title": "The Fomorians",
+   "world": "Astraverse",
+   "target": "Celtic Mythos",
+   "text": "MONSTERS. The Fomorians are massive, asymmetrical sea-giants. They carry obsidian weapons and wear bone armour.\n\nThey are Balor's shock troops. They swarm realms from beneath dark tides."
+  },
+  {
+   "id": "celtic-20261225-lore-the-dullahan",
+   "type": "add_lore",
+   "title": "The Dullahan",
+   "world": "Astraverse",
+   "target": "Celtic Mythos",
+   "text": "MONSTERS. The Dullahan are headless, armoured riders on black warhorses. Each carries its own glowing severed head under one arm, and a spine-whip in the other.\n\nThey are elite underworld reapers. Dasanan could easily hijack them with his necromancy."
+  },
+  {
+   "id": "celtic-20261225-idea-next-question",
+   "type": "add_idea",
+   "title": "OPEN QUESTION: Egyptian, Aztec, or the God-War timeline?",
+   "world": "Astraverse",
+   "target": "Open question — not decided",
+   "text": "NOT DECIDED YET — Suryansh will choose. With Slavic and Celtic both locked in, the options are: build out the Egyptian pantheon next, build out the Aztec pantheon next, or start mapping the actual timeline of the God-War — how these pantheons clash and fall before Inti and Nirbhik make their final stand. None of these is decided until Suryansh says so."
+  }
+ ]
 }
